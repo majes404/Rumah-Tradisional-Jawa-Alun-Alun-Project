@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Jenis Rumah - Rumah Tradisional Jawa</title>
+    <link rel="icon" type="image/x-icon" href="../assets/icons/favicon.ico" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../styles/jenis-rumah-detail.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar-logo">
+        <a href="../index.html">
+          <img
+            src="../assets/images/logo-rumah-tradisional-jawa.png"
+            alt="Logo Rumah Tradisional Jawa"
+          />
+        </a>
+      </div>
+      <ul class="navbar-links">
+        <li><a href="beranda.html">BERANDA</a></li>
+        <li><a href="ritual-adat.html">RITUAL ADAT</a></li>
+        <li><a href="ukiran.html">UKIRAN</a></li>
+        <li><a href="jenis-rumah.html" class="active">JENIS RUMAH</a></li>
+        <li class="komponen-menu-item">
+          <a href="#" id="komponen-btn">KOMPONEN</a>
+          <div class="komponen-popup" id="komponen-popup" style="display: none">
+            <ul>
+              <li>
+                <a href="komponen.html?tipe=atap">Komponen Atap Rumah</a
+                ><span class="arrow-popup">></span>
+              </li>
+              <li>
+                <a href="komponen.html?tipe=tiang">Komponen Tiang Rumah</a
+                ><span class="arrow-popup">></span>
+              </li>
+              <li>
+                <a href="komponen.html?tipe=ruang">Ruang Rumah</a
+                ><span class="arrow-popup">></span>
+              </li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="breadcrumbs">
+      <ul>
+        <li><a href="../index.html">Rumah Tradisional Jawa</a></li>
+        <li><a href="jenis-rumah.html">Jenis Rumah</a></li>
+        <li id="breadcrumb-current">Memuat...</li>
+      </ul>
+    </div>
+    
+    <main class="detail-container">
+      <div class="detail-description">
+        <a href="jenis-rumah.html" class="back-button">
+          <span class="arrow">&larr;</span>
+        </a>
+        <h1 id="detail-judul">Memuat...</h1>
+        <p id="detail-deskripsi"></p>
+        <p class="sumber-teks" id="detail-sumber"></p>
+      </div>
+    </main>
+    <section class="separator-bar">
+      <h2 id="sub-jenis-judul">Memuat...</h2>
+    </section>
+    <main class="sub-grid-container" id="sub-grid-container"></main>
+    <footer class="footer">
+      <p>Copyright &copy; 2025 UNIVERSITAS KRISTEN DUTA WACANA</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+      defer
+    ></script>
+    <script src="../assets/js/supabase-client.js" defer></script>
+    <script src="../assets/js/script.js" defer></script>
+    <script src="../assets/js/jenis-rumah-detail.js" defer></script>
+  </body>
+</html>

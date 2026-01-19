@@ -1,0 +1,261 @@
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  /* Mengatur tinggi minimum agar footer bisa menempel di bawah */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+/* 1. Styling Navbar */
+.navbar {
+  display: flex;
+  flex-direction: column; /* Mengatur item (logo & link) secara vertikal */
+  align-items: flex-start; /* Mengatur item rata kiri */
+  padding: 15px 50px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eee; /* Garis di bawah navbar */
+  width: 100%;
+  gap: 15px; /* Jarak antara logo dan menu link */
+}
+
+.navbar-logo img {
+  width: 125px; /* Sesuaikan ukuran logo Anda */
+  height: auto;
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none; /* Hilangkan bulatan <li> */
+  gap: 30px; /* Jarak antar menu */
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.navbar-links a.active,
+.navbar-links a:hover {
+  color: #c0392b; /* Warna aksen (merah) saat aktif atau di-hover */
+}
+
+/* 2. Styling Konten Utama (Hero) */
+main {
+  /* flex: 1; akan membuat konten mengisi ruang sisa antara navbar dan footer */
+  flex: 1;
+  display: flex;
+  width: 100%;
+}
+
+.hero-container {
+  display: flex;
+  width: 100%;
+  align-items: center; /* Konten sejajar di tengah */
+}
+
+.hero-image {
+  flex: 1; /* Lebar 50% */
+}
+
+.hero-image img {
+  width: 100%;
+  height: 543px; /* Menyamakan tinggi gambar */
+  object-fit: cover; /* Memastikan gambar menutupi area tanpa distorsi */
+  display: block;
+}
+
+.hero-content {
+  flex: 1; /* Lebar 50% */
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start; /* Konten rata kiri */
+  background-color: #ededed;
+  height: 543px; /* Menyamakan tinggi dengan gambar */
+}
+
+.hero-content h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.hero-content p {
+  font-size: 14px;
+  font-weight: 300; /* ExtraLight */
+  margin-top: 14px;
+}
+
+.hero-content .btn {
+  margin-top: 24px;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  border: 1px solid #00000069;
+  text-decoration: none;
+  color: #000000;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border-radius: 20px;
+}
+
+.hero-content .btn:hover {
+  background-color: #f1f1f1;
+}
+
+/* 3. Styling Footer */
+.footer {
+  width: 100%;
+  background-color: #ededed;
+  padding: 8px 0;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 11px;
+  font-weight: 500; /* Medium */
+}
+
+/* ================================================
+  5. Styling Popup Komponen (Navbar Putih)
+  ================================================
+*/
+
+/* Pastikan LI memiliki position: relative */
+.navbar-links .komponen-menu-item {
+  position: relative; 
+}
+
+/* Styling dasar popup */
+.komponen-popup {
+  position: absolute;       
+  top: calc(100% + 5px);    /* Di bawah parent LI */
+  right: 0;                 /* Rata kanan LI */
+  /* atau left: 0; */       /* Jika ingin rata kiri LI */
+  background-color: #f0f0f0; 
+  border-radius: 8px;       
+  padding: 10px 0;          
+  min-width: 220px;         
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+  z-index: 20;              
+  border: 1px solid #ddd;   
+}
+
+/* (Sisa style .komponen-popup ul, li, a, .arrow-popup tetap sama) */
+.komponen-popup ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.komponen-popup li {
+  padding: 8px 20px;       
+  display: flex;            
+  justify-content: space-between; 
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.komponen-popup li:hover {
+  background-color: #e0e0e0; 
+}
+.komponen-popup a {
+  text-decoration: none;
+  color: #333;            
+  font-size: 14px;
+  font-weight: 500;       
+  text-transform: none; 
+  letter-spacing: normal;
+}
+.arrow-popup {
+  font-size: 16px;
+  color: #555;
+}
+
+.dimiliki-section a.active,
+.dimiliki-section a:hover {
+  background-color: #c0392b;
+  color: white; /* Warna aksen (merah) saat aktif atau di-hover */
+  font-weight: bolder;
+}
+
+.list-group a.active,
+.list-group a:hover {
+  color: #c0392b; /* Warna aksen (merah) saat aktif atau di-hover */
+  font-weight: bolder;
+}
+.dimiliki-item-link{
+  
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 9px;
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  cursor: pointer;
+}
+.lists-wrapper a {
+  text-decoration: none;
+}
+.lists-wrapper a.active,
+.lists-wrapper a:hover {
+  background-color: #c0392b;
+  color: white; /* Warna aksen (merah) saat aktif atau di-hover */
+  font-weight: bolder;
+}
+
+/* Breadcrumbs Style */
+.breadcrumbs {
+  padding: 15px 5%; /* Sesuaikan dengan padding container utama Anda */
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #666;
+}
+
+.breadcrumbs ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 0;
+}
+
+.breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.breadcrumbs li + li::before {
+  content: "/";
+  margin: 0 10px;
+  color: #ccc;
+}
+
+.breadcrumbs a {
+  text-decoration: none;
+  color: #c0392b; /* Warna coklat sesuai tema kayu/tradisional */
+  transition: color 0.3s;
+}
+
+.breadcrumbs a:hover {
+  color: #c0392b;
+  text-decoration: underline;
+}
+
+.breadcrumbs li:last-child {
+  color: #333;
+  font-weight: 600;
+  pointer-events: none; /* Item terakhir tidak bisa diklik */
+}

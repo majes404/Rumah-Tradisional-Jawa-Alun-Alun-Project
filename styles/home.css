@@ -1,0 +1,136 @@
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #ffffff; /* Warna teks default putih */
+  background-color: #000; /* Fallback jika gambar gagal dimuat */
+}
+
+/* Wrapper utama untuk halaman beranda
+*/
+.home-wrapper {
+  height: 100vh; /* Set tinggi 100% viewport */
+  width: 100%;
+  position: relative; /* Kunci untuk positioning absolut di dalamnya */
+  overflow: hidden; /* Sembunyikan jika ada yang meluap */
+
+  /* Path gambar latar:
+    Keluar dari 'styles' (../), lalu masuk ke 'assets/images/'.
+  */
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../assets/images/rumah-joglo.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* 1. Styling Navbar (Kiri Atas) */
+.navbar {
+  position: absolute; /* Diposisikan menempel di atas */
+  top: 40px;
+  left: 50px;
+  z-index: 10;
+}
+
+.navbar-logo img {
+  width: 125px; /* Sesuaikan ukuran logo Anda */
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 50px; /* Jarak antar menu */
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600; /* SemiBold */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.navbar-links a.active,
+.navbar-links a:hover {
+  font-weight: 800; /* ExtraBold saat aktif/hover */
+}
+
+/* 2. Styling Konten Utama (Tengah) */
+.hero-content {
+  position: absolute; /* Diposisikan di tengah */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Trik centering */
+  z-index: 5;
+
+  width: 100%; /* Lebar penuh agar bisa rata tengah */
+  padding: 20px; /* Jarak aman di layar kecil */
+  text-align: center;
+}
+
+.hero-content h1 {
+  text-transform: uppercase;
+}
+
+.hero-content h1 .line1 {
+  font-size: 60px;
+  display: block;
+  font-weight: bold;
+}
+
+.hero-content h1 .line2 {
+  font-size: 60px;
+  display: block;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  font-weight: 300; /* Light */
+  margin-top: 15px;
+}
+
+/* 3. Styling Scroll Indicator (Bawah Tengah) */
+.scroll-indicator {
+  position: absolute; /* Diposisikan di bawah */
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%); /* Center horizontal */
+  z-index: 5;
+
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ffffff;
+  border-radius: 50%; /* Membuatnya bulat */
+
+  /* Flex untuk menengahkan panah di dalamnya */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.scroll-indicator:hover {
+  background-color: rgba(255, 255, 255, 0.1); /* Efek hover */
+}
+
+/* Membuat panah ke bawah dengan CSS */
+.scroll-arrow {
+  width: 8px;
+  height: 8px;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  transform: rotate(-45deg);
+  margin-top: -4px; /* Penyesuaian posisi panah */
+}

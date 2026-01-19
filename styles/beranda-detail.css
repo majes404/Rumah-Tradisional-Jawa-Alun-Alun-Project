@@ -1,0 +1,75 @@
+/* ================================================
+  STYLES KHUSUS UNTUK HALAMAN DETAIL BERANDA
+  File: styles/beranda-detail.css
+  ================================================
+*/
+
+.detail-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 30px;
+  color: #333;
+}
+
+/* Tombol Kembali */
+.back-button {
+  text-decoration: none;
+  color: #555;
+  font-size: 24px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+/* Wrapper untuk layout 2 kolom */
+.detail-layout {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start; /* Sejajarkan paragraf & gambar */
+}
+
+/* Kolom Kiri */
+.detail-content-left {
+  flex: 1; /* Sekitar 50% lebar */
+  text-align: left;
+  text-align: justify;
+}
+
+/* Paragraf Deskripsi */
+.detail-content-left p {
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 400;
+  color: #333;
+  /* Justify text if needed */
+  /* text-align: justify; */
+}
+
+/* Teks Sumber */
+.sumber-teks {
+  margin-top: 15px;
+  font-size: 13px;
+  font-style: italic;
+  color: #555;
+}
+
+/* Kolom Kanan */
+.detail-content-right {
+  flex: 1; /* Sekitar 50% lebar */
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Gambar */
+.detail-image {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #f0f0f0; /* Fallback jika gambar gagal */
+  object-fit: cover;
+}

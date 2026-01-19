@@ -1,0 +1,56 @@
+/* ================================================
+  STYLES KHUSUS UNTUK HALAMAN UKIRAN
+  File: styles/ukiran.css
+  ================================================
+*/
+
+/* Kontainer utama untuk halaman grid */
+.grid-container {
+  width: 100%;
+  padding: 40px 50px; 
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Menghilangkan gaya default link (garis bawah, warna biru) */
+.grid-item-link {
+  text-decoration: none;
+  color: inherit; /* Mewarisi warna teks dari parent */
+  border-radius: 8px; /* Menambahkan radius ke link agar hover-nya rapi */
+  transition: all 0.2s ease-in-out;
+}
+
+/* Memberi style pada grid item itu sendiri */
+.grid-item {
+  border: 1px solid transparent; /* Border transparan agar layout tidak 'loncat' saat hover */
+  border-radius: 8px; /* Sesuaikan dengan link */
+  padding: 10px; /* Memberi sedikit ruang di dalam item */
+}
+
+/* Efek hover: bayangan dan sedikit terangkat */
+.grid-item-link:hover .grid-item {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #eee;
+}
+
+/* Placeholder gambar (kotak abu-abu) */
+.item-image-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3; /* Rasio gambar 4:3 */
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  object-fit: cover;
+  /* background-image: url('../assets/images/image-placeholder.svg');
+  background-position: center center; */
+}
+
+/* Label teks di bawah gambar */
+.item-label {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}

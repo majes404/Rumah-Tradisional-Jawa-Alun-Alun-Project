@@ -1,0 +1,67 @@
+/* File: styles/komponen-grid.css */
+
+.komponen-container {
+  max-width: 1100px; 
+  margin: 40px auto;
+  padding: 0 30px; 
+  color: #333;
+}
+
+/* Tombol Kembali (sama seperti halaman detail) */
+.back-button {
+  text-decoration: none;
+  color: #555;
+  font-size: 24px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+/* Judul Halaman (sesuai gambar) */
+.komponen-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #000;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Grid untuk link komponen */
+.komponen-grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 Kolom */
+  gap: 20px 40px; /* Jarak baris dan kolom */
+  max-width: 900px;
+  margin: 0 auto; /* Tengahkan grid */
+}
+
+/* Styling untuk setiap link */
+a.komponen-grid-link {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 5px;
+  
+  display: flex;
+  justify-content: space-between; /* Nama di kiri, panah di kanan */
+  align-items: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+a.komponen-grid-link:hover {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+a.komponen-grid-link .arrow-link {
+  font-size: 1.5rem;
+  font-weight: bold;
+}

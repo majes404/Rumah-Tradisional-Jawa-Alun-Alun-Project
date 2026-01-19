@@ -1,0 +1,115 @@
+/* ================================================
+  STYLES KHUSUS UNTUK HALAMAN SUB-DETAIL JENIS RUMAH (Versi Baru)
+  File: styles/jenis-rumah-sub-detail.css
+  ================================================
+*/
+
+.sub-detail-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 30px;
+  color: #333;
+}
+
+/* Tombol Kembali */
+.back-button {
+  text-decoration: none;
+  color: #555;
+  font-size: 24px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+/* Judul Utama */
+.sub-detail-container h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #000;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+/* Wrapper untuk layout 2 kolom (konten & gambar) */
+.sub-detail-layout {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Kolom Kiri (Konten) */
+.sub-detail-content {
+  flex: 2; /* Kolom kiri lebih lebar (sekitar 66%) */
+  text-align: left;
+}
+
+/* Kolom Kanan (Gambar) */
+.sub-detail-images {
+  flex: 1; /* Kolom kanan lebih sempit (sekitar 33%) */
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Jarak antar gambar */
+}
+
+/* Placeholder Gambar (atau gambar asli) */
+.detail-image-placeholder {
+  width: 125%;
+  aspect-ratio: 4 / 3; 
+  background-color: #f0f0f0; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* Paragraf Deskripsi */
+#detail-deskripsi {
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 400;
+  color: #333;
+  text-align: justify;
+}
+
+/* Bagian Kasta */
+.kasta-section {
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 400;
+}
+.kasta-section strong {
+  font-weight: 600;
+}
+
+/* Wrapper untuk semua daftar */
+.lists-wrapper {
+  margin-top: 30px;
+  display: grid;
+  /* 2 kolom untuk daftar */
+  grid-template-columns: 1fr 1fr;
+  /* Jarak antar grup daftar */
+  gap: 30px;
+}
+
+.list-group h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.list-group ul {
+  margin: 0;
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-group li {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 5px;
+}

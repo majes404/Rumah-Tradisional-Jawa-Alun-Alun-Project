@@ -1,0 +1,123 @@
+/* ================================================
+  STYLES KHUSUS UNTUK HALAMAN DETAIL JENIS RUMAH (Versi Grid)
+  File: styles/jenis-rumah-detail.css
+  ================================================
+*/
+
+/* Kontainer untuk deskripsi utama */
+.detail-container {
+  /* Tidak lagi 2 kolom, jadi lebarnya bisa diatur */
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 30px;
+  color: #333;
+}
+
+/* Tombol Kembali */
+.back-button {
+  text-decoration: none;
+  color: #555;
+  font-size: 24px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+/* Judul Utama */
+.detail-container h1 {
+  font-size: 32px;
+  font-weight: 800; /* ExtraBold */
+  color: #000;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+/* Paragraf Deskripsi */
+.detail-description p {
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 400;
+  color: #333;
+  text-align: justify;
+}
+
+/* Teks Sumber */
+.sumber-teks {
+  margin-top: 15px;
+  font-size: 13px;
+  font-style: italic;
+  color: #555;
+}
+
+/* ================================================
+  SEPARATOR BAR
+  ================================================
+*/
+.separator-bar {
+  background-color: #000;
+  color: #fff;
+  padding: 20px 30px;
+  text-align: center;
+  margin-top: 50px; /* Jarak dari deskripsi */
+}
+
+.separator-bar h2 {
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ================================================
+  GRID SUB-JENIS
+  ================================================
+*/
+.sub-grid-container {
+  width: 100%;
+  max-width: 1100px; /* Lebar grid */
+  margin: 40px auto; /* Jarak dari separator bar */
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Style untuk item grid (gambar + label) */
+.grid-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #fff;
+  transition: all 0.2s ease-in-out;
+}
+
+.grid-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Placeholder gambar (kotak abu-abu) */
+.item-image-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3; /* Rasio gambar 4:3 */
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-image: url('../assets/images/image-placeholder.svg');
+  background-position: center center;
+  object-fit: cover;
+}
+
+/* Label teks di bawah gambar */
+.item-label {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  padding-left: 5px; /* Sedikit padding agar rapi */
+}

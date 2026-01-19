@@ -1,0 +1,106 @@
+/* ================================================
+  STYLES KHUSUS UNTUK HALAMAN DETAIL UKIRAN
+  File: styles/ukiran-detail.css
+  ================================================
+*/
+
+.detail-container {
+  max-width: 1100px; 
+  margin: 40px auto;
+  padding: 0 30px; /* Sesuai padding terakhir yg Anda minta */
+  color: #333;
+}
+
+/* Tombol Kembali */
+.back-button {
+  text-decoration: none;
+  color: #555;
+  font-size: 24px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+/* Judul Utama */
+.detail-container h1 {
+  font-size: 32px;
+  font-weight: 800; /* ExtraBold */
+  color: #000;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+/* Wrapper untuk layout 2 kolom */
+.detail-layout {
+  display: flex;
+  gap: 40px; /* Jarak antara kolom kiri dan kanan */
+  align-items: flex-start; /* Sejajarkan paragraf & gambar */
+}
+
+/* Kolom Kiri */
+.detail-content-left {
+  flex: 1; 
+  text-align: left; /* Memastikan rata kiri */
+}
+
+/* Paragraf Deskripsi */
+.detail-content-left p {
+  font-size: 15px;
+  line-height: 1.7; 
+  font-weight: 400;
+  color: #333;
+  text-align: justify;
+}
+
+/* Kolom Kanan */
+.detail-content-right {
+  flex: 1; 
+  display: flex;
+  align-items: flex-start; 
+}
+
+/* Placeholder Gambar (atau gambar asli) */
+.detail-image-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3; 
+  background-color: #f0f0f0; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* Bagian "Dimilki oleh" */
+.dimiliki-section {
+  margin-top: 30px;
+}
+
+.dimiliki-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+/* Wrapper untuk 2 kolom daftar */
+.dimiliki-list {
+  display: flex;
+  gap: 20px;
+}
+
+.list-column {
+  flex: 1; 
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list-column li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #333;
+}

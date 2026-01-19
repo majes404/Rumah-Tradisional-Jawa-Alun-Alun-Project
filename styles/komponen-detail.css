@@ -1,0 +1,102 @@
+/* File: styles/komponen-detail.css */
+*{
+  font-size: 15px;
+}
+.detail-container {
+  max-width: 1100px; 
+  margin: 40px auto;
+  padding: 0 30px; 
+  color: #333;
+}
+
+/* Tombol Kembali */
+.back-button {
+  text-decoration: none;
+  color: #555;
+  font-size: 24px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+/* Wrapper untuk layout 2 kolom */
+.detail-layout {
+  display: flex;
+  gap: 40px; 
+  align-items: flex-start; /* Sejajarkan bagian atas kolom */
+}
+
+/* Kolom Kiri (Teks) */
+.detail-content-left {
+  flex: 1; /* Mengambil 50% lebar */
+  text-align: left; 
+}
+
+.detail-content-left h1 {
+  font-size: 32px;
+  font-weight: 800; /* ExtraBold */
+  color: #000;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.detail-content-left p{
+  font-size: 15px;
+  line-height: 1.7; 
+  font-weight: 400;
+  color: #333;
+  text-align: justify;
+}
+
+/* Kolom Kanan (Gambar) */
+.detail-content-right {
+  flex: 1; /* Mengambil 50% lebar */
+  display: flex;
+  align-items: flex-start; 
+}
+
+/* Placeholder Gambar (atau gambar asli) */
+.detail-image-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3; 
+  background-color: #f0f0f0; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  object-fit: cover; 
+}
+
+/* Bagian "Dimilki oleh" */
+.dimiliki-section {
+  margin-top: 30px;
+}
+
+.dimiliki-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+/* Wrapper untuk 2 kolom daftar */
+.dimiliki-list {
+  display: flex;
+  gap: 20px; /* Jarak antar kolom daftar */
+}
+
+.list-column {
+  flex: 1; /* Setiap kolom daftar lebarnya 50% */
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list-column li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #333;
+}
